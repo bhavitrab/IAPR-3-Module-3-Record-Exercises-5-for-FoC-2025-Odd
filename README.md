@@ -5,7 +5,6 @@ IAPR-3- Module 3 - FoC
 Ex.No:11
 Formulate a C program to convert a given decimal number into its binary equivalent and display it.
 
-Date :
 Aim:
 To formulate a C program to convert a decimal number into its binary equivalent and display it.
 
@@ -35,6 +34,9 @@ Step 8:
 Stop
 
 Program:
+
+
+```
 #include <stdio.h>
 int main(){
     int decimal, binary[32];
@@ -56,8 +58,11 @@ int main(){
     printf("\n");
     return 0;
 }
+
+```
 Output:
-Screenshot 2026-05-10 195944
+<img width="1155" height="629" alt="{14B6B06B-8234-48E9-A904-075AFC071631}" src="https://github.com/user-attachments/assets/4d77f6f6-72f2-4138-a5f8-366208d1853b" />
+
 Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -106,6 +111,8 @@ Step 9:
 Stop
 
 Program:
+
+```
 int main(){
     int a[10][10];
     int r, c, i, j, k;
@@ -145,8 +152,11 @@ int main(){
     }
     return 0;
 }
+
+```
 Output:
-Screenshot 2026-05-10 195959
+<img width="1132" height="561" alt="{A2030308-6BCA-4B4E-BDBE-7D08558E0667}" src="https://github.com/user-attachments/assets/84fb356f-613c-47af-9dab-b0b584a168e5" />
+
 Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -155,7 +165,6 @@ IAPR-3- Module 3 - FoC
 Ex.No:13
 Formulate a C program to reverse a string entered by the user and display the reversed string.
 
-Date :
 Aim:
 To formulate a C program that reads a string from the user, reverses it, and prints the reversed string.
 
@@ -191,6 +200,8 @@ Step 10:
 Stop
 
 Program:
+
+```
 #include <stdio.h>
 #include <string.h>
 int main(){
@@ -208,8 +219,11 @@ int main(){
     printf("\n");
     return 0;
 }
+
+```
 Output:
-Screenshot 2026-05-10 200014
+<img width="1157" height="544" alt="{8D6B46B7-DAA6-4438-9CFB-10D2C07F2D9E}" src="https://github.com/user-attachments/assets/0149846e-1f35-4756-9e33-7a77c8344f29" />
+
 Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -218,7 +232,6 @@ IAPR-3- Module 3 - FoC
 Ex.No:14
 Formulate a C program to count the frequency of each character in a given string and display the count of every character.
 
-Date :
 Aim:
 To formulate a C program that accepts a string from the user and calculates the frequency of each character in the string.
 
@@ -253,6 +266,9 @@ Step 8:
 Stop
 
 Program:
+
+
+```
 int main(){
     char str[200];
     int freq[256] = {0};
@@ -269,8 +285,11 @@ int main(){
     }
     return 0;
 }
+
+```
 Output:
-Screenshot 2026-05-10 200036
+<img width="1150" height="503" alt="{810EB713-E8D5-40E2-81C2-698155AE3D71}" src="https://github.com/user-attachments/assets/6ae99893-61d9-461d-bbec-48565d455ce1" />
+
 Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -278,8 +297,6 @@ Thus, the program was implemented and executed successfully, and the required ou
 IAPR-3- Module 3 - FoC
 Ex.No:15
 Formulate a C program to remove duplicate words from a given string and display the string with only unique words.
-
-Date :
 Aim:
 To formulate a C program to remove duplicate words from a given string and display the string with only unique words.
 
@@ -313,6 +330,9 @@ Step 8:
 Stop
 
 Program:
+
+
+```
 #include <stdio.h>
 #include <string.h>
 int main()
@@ -352,7 +372,10 @@ int main()
     }
     return 0;
 }
+
+```
 Output:
-Screenshot 2026-05-10 200146
+<img width="1031" height="561" alt="{6E6BE1B6-6281-4977-949E-7EEB73B63DF1}" src="https://github.com/user-attachments/assets/7711d1b0-8b1d-4dcf-9b0a-ac9583ac7000" />
+
 Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
